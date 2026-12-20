@@ -11,12 +11,8 @@
       <h3>Adithya · <code>@code-by-adi7</code></h3>
       <p>BCA student, always shipping something — web apps, desktop utilities, computer vision &amp; ML prototypes.</p>
       <p>
-        <a href="https://linkedin.com/in/adithya-adi7">
-          <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
-        </a>
-        <a href="mailto:adicazz7@gmail.com">
-          <img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
-        </a>
+        <a href="https://linkedin.com/in/adithya-adi7"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+        <a href="mailto:adicazz7@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
       </p>
     </td>
   </tr>
