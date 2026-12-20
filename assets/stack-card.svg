@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 248" width="100%" role="img" aria-label="Tech stack">
+  <style>
+    <![CDATA[
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      }
+      .row-anim {
+        opacity: 0;
+        animation: fadeIn 0.45s ease-out forwards;
+      }
+      .r1 { animation-delay: 0.08s; }
+      .r2 { animation-delay: 0.18s; }
+      .r3 { animation-delay: 0.28s; }
+      .r4 { animation-delay: 0.38s; }
+
+      .idx {
+        font-size: 11px;
+        font-weight: 700;
+        animation: accentCycle 6s ease-in-out infinite;
+      }
+
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+
+      @keyframes accentCycle {
+        0%, 100% { fill: #56d4dd; }
+        33% { fill: #58a6ff; }
+        66% { fill: #39d353; }
+      }
+    ]]>
+  </style>
+
+  <!-- Card Container -->
+  <rect x="1" y="1" width="898" height="246" rx="12" fill="#0d1117" stroke="#21262d" stroke-width="1.5" />
+
+  <!-- Header -->
+  <text x="24" y="27" fill="#8b949e" font-size="12" class="mono">// stack</text>
+  <text x="876" y="27" text-anchor="end" fill="#484f58" font-size="11" class="mono">22 technologies</text>
+  <line x1="2" y1="42" x2="898" y2="42" stroke="#21262d" stroke-width="1" />
+
+  <!-- Row 1: Languages (y = 58) -->
+  <g class="row-anim r1">
+    <text x="24" y="76" class="mono idx">01</text>
+    <text x="48" y="76" fill="#6e7681" font-size="11" font-weight="600" letter-spacing="0.8" class="mono">LANGUAGES</text>
+
+    <rect x="164" y="58" width="110" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="177" cy="72" r="3.5" fill="#3178c6" />
+    <text x="188" y="76" fill="#e6edf3" font-size="12" class="mono">TypeScript</text>
+
+    <rect x="284" y="58" width="110" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="297" cy="72" r="3.5" fill="#f7df1e" />
+    <text x="308" y="76" fill="#e6edf3" font-size="12" class="mono">JavaScript</text>
+
+    <rect x="404" y="58" width="82" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="417" cy="72" r="3.5" fill="#3776ab" />
+    <text x="428" y="76" fill="#e6edf3" font-size="12" class="mono">Python</text>
+
+    <rect x="496" y="58" width="46" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="509" cy="72" r="3.5" fill="#a8b9cc" />
+    <text x="520" y="76" fill="#e6edf3" font-size="12" class="mono">C</text>
+
+    <rect x="552" y="58" width="60" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="565" cy="72" r="3.5" fill="#00599c" />
+    <text x="576" y="76" fill="#e6edf3" font-size="12" class="mono">C++</text>
+
+    <rect x="622" y="58" width="52" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="635" cy="72" r="3.5" fill="#9b4f96" />
+    <text x="646" y="76" fill="#e6edf3" font-size="12" class="mono">C#</text>
+
+    <rect x="684" y="58" width="68" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="697" cy="72" r="3.5" fill="#ed8b00" />
+    <text x="708" y="76" fill="#e6edf3" font-size="12" class="mono">Java</text>
+  </g>
+
+  <!-- Row 2: Web & Backend (y = 104) -->
+  <g class="row-anim r2">
+    <text x="24" y="122" class="mono idx">02</text>
+    <text x="48" y="122" fill="#6e7681" font-size="11" font-weight="600" letter-spacing="0.8" class="mono">WEB &amp; API</text>
+
+    <rect x="164" y="104" width="88" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="177" cy="118" r="3.5" fill="#ffffff" />
+    <text x="188" y="122" fill="#e6edf3" font-size="12" class="mono">Next.js</text>
+
+    <rect x="262" y="104" width="74" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="275" cy="118" r="3.5" fill="#61dafb" />
+    <text x="286" y="122" fill="#e6edf3" font-size="12" class="mono">React</text>
+
+    <rect x="346" y="104" width="124" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="359" cy="118" r="3.5" fill="#06b6d4" />
+    <text x="370" y="122" fill="#e6edf3" font-size="12" class="mono">Tailwind CSS</text>
+
+    <rect x="480" y="104" width="88" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="493" cy="118" r="3.5" fill="#009688" />
+    <text x="504" y="122" fill="#e6edf3" font-size="12" class="mono">FastAPI</text>
+
+    <rect x="578" y="104" width="68" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="591" cy="118" r="3.5" fill="#512bd4" />
+    <text x="602" y="122" fill="#e6edf3" font-size="12" class="mono">.NET</text>
+  </g>
+
+  <!-- Row 3: AI, Vision & Data (y = 150) -->
+  <g class="row-anim r3">
+    <text x="24" y="168" class="mono idx">03</text>
+    <text x="48" y="168" fill="#6e7681" font-size="11" font-weight="600" letter-spacing="0.8" class="mono">AI &amp; DATA</text>
+
+    <rect x="164" y="150" width="82" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="177" cy="164" r="3.5" fill="#5c3ee8" />
+    <text x="188" y="168" fill="#e6edf3" font-size="12" class="mono">OpenCV</text>
+
+    <rect x="256" y="150" width="110" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="269" cy="164" r="3.5" fill="#ff6f00" />
+    <text x="280" y="168" fill="#e6edf3" font-size="12" class="mono">TensorFlow</text>
+
+    <rect x="376" y="150" width="74" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="389" cy="164" r="3.5" fill="#4dabcf" />
+    <text x="400" y="168" fill="#e6edf3" font-size="12" class="mono">NumPy</text>
+
+    <rect x="460" y="150" width="110" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="473" cy="164" r="3.5" fill="#4169e1" />
+    <text x="484" y="168" fill="#e6edf3" font-size="12" class="mono">PostgreSQL</text>
+
+    <rect x="580" y="150" width="74" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="593" cy="164" r="3.5" fill="#4479a1" />
+    <text x="604" y="168" fill="#e6edf3" font-size="12" class="mono">MySQL</text>
+
+    <rect x="664" y="150" width="110" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="677" cy="164" r="3.5" fill="#f80000" />
+    <text x="688" y="168" fill="#e6edf3" font-size="12" class="mono">Oracle SQL</text>
+  </g>
+
+  <!-- Row 4: Tools & Environments (y = 196) -->
+  <g class="row-anim r4">
+    <text x="24" y="214" class="mono idx">04</text>
+    <text x="48" y="214" fill="#6e7681" font-size="11" font-weight="600" letter-spacing="0.8" class="mono">TOOLS &amp; ENV</text>
+
+    <rect x="164" y="196" width="60" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="177" cy="210" r="3.5" fill="#f05032" />
+    <text x="188" y="214" fill="#e6edf3" font-size="12" class="mono">Git</text>
+
+    <rect x="234" y="196" width="102" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="247" cy="210" r="3.5" fill="#15e0ed" />
+    <text x="258" y="214" fill="#e6edf3" font-size="12" class="mono">Parrot OS</text>
+
+    <rect x="346" y="196" width="82" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="359" cy="210" r="3.5" fill="#ffffff" />
+    <text x="370" y="214" fill="#e6edf3" font-size="12" class="mono">Vercel</text>
+
+    <rect x="438" y="196" width="88" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle cx="451" cy="210" r="3.5" fill="#00c7b7" />
+    <text x="462" y="214" fill="#e6edf3" font-size="12" class="mono">Netlify</text>
+  </g>
+</svg>

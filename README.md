@@ -23,7 +23,7 @@
 </table>
 
 <p align="center">
-  <img src="./assets/tech-stack.svg" alt="Tech Stack" width="100%" />
+  <img src="./assets/stack-card.svg" alt="Tech Stack" width="100%" />
 </p>
 
 ### `// contribution-arcade`
