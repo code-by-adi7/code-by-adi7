@@ -2,47 +2,29 @@
   <img src="./assets/ascii-banner.svg" alt="code-by-adi7" width="100%" />
 </p>
 
-> BCA student, always shipping something — web apps, desktop utilities, computer vision & ML prototypes.
+<table>
+  <tr>
+    <td width="230" align="center">
+      <img src="./assets/ascii-portrait.gif" alt="Adithya ASCII Portrait" width="210" />
+    </td>
+    <td>
+      <h3>Adithya · <code>@code-by-adi7</code></h3>
+      <p>BCA student, always shipping something — web apps, desktop utilities, computer vision &amp; ML prototypes.</p>
+      <p>
+        <a href="https://linkedin.com/in/adithya-adi7">
+          <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+        </a>
+        <a href="mailto:adicazz7@gmail.com">
+          <img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
----
-
-### `// stack`
-
-**Languages**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
-![C](https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=A8B9CC)
-![C++](https://img.shields.io/badge/C%2B%2B-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00599C)
-![C#](https://img.shields.io/badge/C%23-0d1117?style=for-the-badge&logo=csharp&logoColor=512BD4)
-![Java](https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-
-**Web & Backend**
-
-![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688)
-![.NET](https://img.shields.io/badge/.NET-0d1117?style=for-the-badge&logo=dotnet&logoColor=512BD4)
-
-**AI, Vision & Data**
-
-![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1117?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
-![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=013243)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-0d1117?style=for-the-badge&logo=oracle&logoColor=F80000)
-
-**Tools & Environments**
-
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
-![Parrot OS](https://img.shields.io/badge/Parrot_OS-0d1117?style=for-the-badge&logo=parrotsecurity&logoColor=15E0ED)
-![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-0d1117?style=for-the-badge&logo=netlify&logoColor=00C7B7)
-
----
+<p align="center">
+  <img src="./assets/tech-stack.svg" alt="Tech Stack" width="100%" />
+</p>
 
 ### `// contribution-arcade`
 
@@ -52,15 +34,4 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/code-by-adi7/code-by-adi7/output/galaga-contribution-graph.svg" />
     <img alt="Galaga Contribution Graph" src="https://raw.githubusercontent.com/code-by-adi7/code-by-adi7/output/galaga-contribution-graph-dark.svg" />
   </picture>
-</p>
-
----
-
-<p align="center">
-  <a href="https://linkedin.com/in/adithya-adi7">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
-  </a>
-  <a href="mailto:adicazz7@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
-  </a>
 </p>

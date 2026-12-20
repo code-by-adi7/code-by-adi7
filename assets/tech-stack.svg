@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 248" width="100%" role="img" aria-label="Tech stack">
+  <style>
+    <![CDATA[
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      }
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      }
+      .row {
+        opacity: 0;
+        animation: fadeSlide 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .r1 { animation-delay: 0.08s; }
+      .r2 { animation-delay: 0.18s; }
+      .r3 { animation-delay: 0.28s; }
+      .r4 { animation-delay: 0.38s; }
+
+      .idx {
+        font-size: 11px;
+        font-weight: 700;
+        animation: accentCycle 6s ease-in-out infinite;
+      }
+
+      @keyframes fadeSlide {
+        from { opacity: 0; transform: translateY(6px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      @keyframes accentCycle {
+        0%, 100% { fill: #56d4dd; }
+        33% { fill: #58a6ff; }
+        66% { fill: #39d353; }
+      }
+    ]]>
+  </style>
+
+  <!-- Card Container -->
+  <rect x="1" y="1" width="898" height="246" rx="12" fill="#0d1117" stroke="#21262d" stroke-width="1.5" />
+
+  <!-- Header -->
+  <text x="24" y="27" fill="#8b949e" font-size="12" class="mono">// stack</text>
+  <text x="876" y="27" text-anchor="end" fill="#484f58" font-size="11" class="mono">22 technologies</text>
+  <line x1="2" y1="42" x2="898" y2="42" stroke="#21262d" stroke-width="1" />
+
+  <!-- Row 1: Languages -->
+  <g class="row r1" transform="translate(0, 58)">
+    <text x="24" y="18" class="mono idx">01</text>
+    <text x="48" y="18" fill="#6e7681" font-size="11" font-weight="600" letter-spacing="0.8" class="mono">LANGUAGES</text>
+
+    <g transform="translate(164, 0)">
+      <rect width="106" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#3178c6" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">TypeScript</text>
+    </g>
+    <g transform="translate(280, 0)">
+      <rect width="106" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#f7df1e" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">JavaScript</text>
+    </g>
+    <g transform="translate(396, 0)">
+      <rect width="78" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#3776ab" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">Python</text>
+    </g>
+    <g transform="translate(484, 0)">
+      <rect width="44" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#a8b9cc" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">C</text>
+    </g>
+    <g transform="translate(538, 0)">
+      <rect width="58" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#00599c" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">C++</text>
+    </g>
+    <g transform="translate(606, 0)">
+      <rect width="50" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#9b4f96" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">C#</text>
+    </g>
+    <g transform="translate(666, 0)">
+      <rect width="64" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#ed8b00" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">Java</text>
+    </g>
+  </g>
+
+  <!-- Row 2: Web & Backend -->
+  <g class="row r2" transform="translate(0, 104)">
+    <text x="24" y="18" class="mono idx">02</text>
+    <text x="48" y="18" fill="#6e7681" font-size="11" font-weight="600" letter-spacing="0.8" class="mono">WEB &amp; API</text>
+
+    <g transform="translate(164, 0)">
+      <rect width="84" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#ffffff" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">Next.js</text>
+    </g>
+    <g transform="translate(258, 0)">
+      <rect width="70" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#61dafb" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">React</text>
+    </g>
+    <g transform="translate(338, 0)">
+      <rect width="120" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#06b6d4" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">Tailwind CSS</text>
+    </g>
+    <g transform="translate(468, 0)">
+      <rect width="84" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#009688" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">FastAPI</text>
+    </g>
+    <g transform="translate(562, 0)">
+      <rect width="64" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#512bd4" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">.NET</text>
+    </g>
+  </g>
+
+  <!-- Row 3: AI, Vision & Data -->
+  <g class="row r3" transform="translate(0, 150)">
+    <text x="24" y="18" class="mono idx">03</text>
+    <text x="48" y="18" fill="#6e7681" font-size="11" font-weight="600" letter-spacing="0.8" class="mono">AI &amp; DATA</text>
+
+    <g transform="translate(164, 0)">
+      <rect width="78" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#5c3ee8" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">OpenCV</text>
+    </g>
+    <g transform="translate(252, 0)">
+      <rect width="106" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#ff6f00" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">TensorFlow</text>
+    </g>
+    <g transform="translate(368, 0)">
+      <rect width="72" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#4dabcf" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">NumPy</text>
+    </g>
+    <g transform="translate(450, 0)">
+      <rect width="106" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#4169e1" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">PostgreSQL</text>
+    </g>
+    <g transform="translate(566, 0)">
+      <rect width="72" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#4479a1" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">MySQL</text>
+    </g>
+    <g transform="translate(648, 0)">
+      <rect width="106" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#f80000" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">Oracle SQL</text>
+    </g>
+  </g>
+
+  <!-- Row 4: Tools & Environments -->
+  <g class="row r4" transform="translate(0, 196)">
+    <text x="24" y="18" class="mono idx">04</text>
+    <text x="48" y="18" fill="#6e7681" font-size="11" font-weight="600" letter-spacing="0.8" class="mono">TOOLS &amp; ENV</text>
+
+    <g transform="translate(164, 0)">
+      <rect width="58" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#f05032" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">Git</text>
+    </g>
+    <g transform="translate(232, 0)">
+      <rect width="98" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#15e0ed" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">Parrot OS</text>
+    </g>
+    <g transform="translate(340, 0)">
+      <rect width="78" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#ffffff" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">Vercel</text>
+    </g>
+    <g transform="translate(428, 0)">
+      <rect width="84" height="28" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1" />
+      <circle cx="13" cy="14" r="3.5" fill="#00c7b7" />
+      <text x="24" y="18" fill="#e6edf3" font-size="12" class="mono">Netlify</text>
+    </g>
+  </g>
+</svg>
