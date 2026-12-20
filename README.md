@@ -5,7 +5,7 @@
 <table>
   <tr>
     <td width="230" align="center">
-      <img src="./assets/ascii-portrait.svg" alt="Adithya ASCII Portrait" width="210" />
+      <img src="./assets/portrait-ascii.svg" alt="Adithya ASCII Portrait" width="210" />
     </td>
     <td>
       <h3>Adithya · <code>@code-by-adi7</code></h3>
